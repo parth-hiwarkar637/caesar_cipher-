@@ -34,6 +34,9 @@ while True:
 
      
     choice = input("Enter your choice: ")
+
+    if choice == "parth" : 
+        print("do you mean by noobparth")
     
   
 
